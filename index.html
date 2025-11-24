@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Unidades — Recursos de Física</title>
+  <style>
+    :root{--bg:#071026;--card:#0b1220;--accent:#06b6d4;--muted:#94a3b8}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial;color:#e6eef6;background:linear-gradient(180deg,#061329 0%, #071026 100%);min-height:100vh}
+    .app{display:grid;grid-template-columns:300px 1fr;gap:20px;padding:28px}
+    .sidebar{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 30px rgba(2,6,23,.6)}
+    .brand{font-weight:700;color:var(--accent);font-size:18px;margin-bottom:8px}
+    .menu{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+    .menu button{background:transparent;border:1px solid transparent;padding:10px 12px;border-radius:8px;color:#cfeff2;text-align:left;cursor:pointer}
+    .menu button:hover{background:rgba(255,255,255,0.02);border-color:rgba(255,255,255,0.02)}
+    .menu button.active{background:linear-gradient(90deg, rgba(6,182,212,0.12), rgba(56,189,248,0.04));border:1px solid rgba(6,182,212,0.18)}
+    .content{padding:20px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 8px 30px rgba(2,6,23,.6);overflow:auto}
+    header h1{margin:0;font-size:22px}
+    .lead{color:var(--muted);margin-top:6px}
+    .section{display:none;margin-top:14px}
+    .section.active{display:block}
+    .btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+    .link-btn{padding:12px 16px;border-radius:10px;border:none;background:var(--accent);color:#022;cursor:pointer;text-decoration:none;font-weight:600}
+    .disabled{opacity:.5;background:transparent;border:1px dashed rgba(255,255,255,0.04);color:var(--muted);padding:14px;border-radius:10px}
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+    @media (max-width:900px){.app{grid-template-columns:1fr;padding:12px}.sidebar{order:2}}
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="Navegacion de unidades">
+      <div class="brand">Recursos de Física — Unidades</div>
+      <div class="lead">Selecciona una unidad para ver sus recursos (documentos y presentaciones).</div>
+      <nav class="menu" id="menu">
+        <button data-target="u1" class="active">Unidad 1</button>
+        <button data-target="u2">Unidad 2</button>
+        <button data-target="u3">Unidad 3</button>
+        <button data-target="u4">Unidad 4</button>
+        <button data-target="u5">Unidad 5</button>
+        <button data-target="u6">Unidad 6</button>
+        <button data-target="u7">Unidad 7</button>
+      </nav>
+      <footer>Versión 1.0</footer>
+    </aside>
+
+    <main class="content" id="main">
+      <header>
+        <h1 id="title">Unidad 1</h1>
+        <div class="lead">Recursos disponibles para cada unidad. Los enlaces abren en una pestaña nueva.</div>
+      </header>
+
+      <section id="u1" class="section active">
+        <h2>Unidad 1</h2>
+        <p>Recursos para la Unidad 1.</p>
+        <div class="btn-row">
+          <a class="link-btn" href="https://docs.google.com/document/d/1qGIkivdmZFETJAPeR62cHZSRXzZUa_Zd/edit?usp=sharing&ouid=110396971077956661093&rtpof=true&sd=true" target="_blank" rel="noopener">Infografía Unidad 1</a>
+          <a class="link-btn" href="https://docs.google.com/document/d/1i4b7Y9ugu5k8pTMFdsQgXK1YWnYR99z3/edit?usp=sharing&ouid=110396971077956661093&rtpof=true&sd=true" target="_blank" rel="noopener">Ejercicios de Física Unidad 1</a>
+        </div>
+      </section>
+
+      <section id="u2" class="section">
+        <h2>Unidad 2</h2>
+        <p>Recursos para la Unidad 2.</p>
+        <div class="btn-row">
+          <a class="link-btn" href="https://docs.google.com/presentation/d/1bKKrmxDW5Ar_Vs23DgpO9W2E5EzuJnlw/edit?usp=sharing&ouid=110396971077956661093&rtpof=true&sd=true" target="_blank" rel="noopener">Ejercicios de Física Unidad 2</a>
+        </div>
+      </section>
+
+      <section id="u3" class="section">
+        <h2>Unidad 3</h2>
+        <p>Recursos para la Unidad 3.</p>
+        <div class="btn-row">
+          <a class="link-btn" href="https://docs.google.com/presentation/d/1Powjt9SePw0nVN_GyfDXWw8Vsq0xMrGD/edit?usp=sharing&ouid=110396971077956661093&rtpof=true&sd=true" target="_blank" rel="noopener">Mapa conceptual Unidad 3</a>
+        </div>
+      </section>
+
+      <section id="u4" class="section">
+        <h2>Unidad 4</h2>
+        <p>Recursos para la Unidad 4.</p>
+        <div class="btn-row">
+          <a class="link-btn" href="https://drive.google.com/file/d/1Se4RzZ4p-eUjJg18j7gOzVuuHmjdXvPK/view?usp=sharing" target="_blank" rel="noopener">Infografía y ejercicios resueltos Unidad 4</a>
+        </div>
+      </section>
+
+      <section id="u5" class="section">
+        <h2>Unidad 5</h2>
+        <p>Recursos para la Unidad 5.</p>
+        <div class="btn-row">
+          <a class="link-btn" href="https://docs.google.com/presentation/d/1Cq0n8DspZXD5kNmqvUVdeRqvaAmy7rma/edit?usp=sharing&ouid=110396971077956661093&rtpof=true&sd=true" target="_blank" rel="noopener">Mapa conceptual Unidad 5</a>
+          <a class="link-btn" href="https://docs.google.com/presentation/d/1MBM0TjObB9fWLG9qCNnT97M_p1gOrWnk/edit?usp=sharing&ouid=110396971077956661093&rtpof=true&sd=true" target="_blank" rel="noopener">Exposición Unidad 5</a>
+        </div>
+      </section>
+
+      <section id="u6" class="section">
+        <h2>Unidad 6</h2>
+        <p class="disabled">No disponible por el momento.</p>
+      </section>
+
+      <section id="u7" class="section">
+        <h2>Unidad 7</h2>
+        <p class="disabled">No disponible por el momento.</p>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    const buttons = document.querySelectorAll('.menu button');
+    const sections = document.querySelectorAll('.section');
+    const title = document.getElementById('title');
+
+    buttons.forEach(btn => btn.addEventListener('click', ()=>{
+      document.querySelector('.menu button.active').classList.remove('active');
+      btn.classList.add('active');
+      showSection(btn.dataset.target);
+    }));
+
+    function showSection(id){
+      sections.forEach(s=>s.classList.remove('active'));
+      const el = document.getElementById(id);
+      if(el) el.classList.add('active');
+      title.innerText = el ? el.querySelector('h2').innerText : 'Unidad';
+    }
+
+    // Inicial
+    showSection('u1');
+  </script>
+</body>
+</html>
